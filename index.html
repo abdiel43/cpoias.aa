@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TuPC en Orden - Copias y Licencias</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset y estilos básicos */
+        body, html { margin: 0; padding: 0; font-family: 'Roboto', sans-serif; }
+        a { text-decoration: none; color: inherit; }
+        header { background: #0078D7; color: white; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; }
+        header nav a { margin: 0 15px; color: white; font-weight: 500; }
+        section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+        h1,h2,h3 { color: #0078D7; }
+        button { background: #0078D7; color: white; border: none; padding: 10px 20px; cursor: pointer; font-weight: bold; border-radius: 5px; }
+        button:hover { background: #005EA6; }
+        .services, .prices { display: flex; flex-wrap: wrap; justify-content: space-around; }
+        .service, .price-item { border: 1px solid #ddd; padding: 20px; margin: 10px; border-radius: 8px; width: 280px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        form { display: flex; flex-direction: column; max-width: 500px; margin: auto; }
+        input, textarea, select { margin: 10px 0; padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+        footer { background: #f2f2f2; padding: 20px; text-align: center; color: #555; }
+        .btn-whatsapp { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: white; border-radius: 50%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; font-size: 30px; text-decoration: none; box-shadow: 0 2px 5px rgba(0,0,0,0.3);}
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>TuPC en Orden</h2>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#copias">Pedir Copias</a>
+            <a href="#licencias">Licencias</a>
+            <a href="#precios">Precios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Inicio -->
+    <section id="inicio" style="text-align:center;">
+        <h1>Tu PC en Orden, Copias y Licencias Rápidas</h1>
+        <p>Impresión de documentos, activación de Windows y Office 365, y limpieza de computadoras de forma rápida y segura.</p>
+        <a href="#copias"><button>Pedir Copias Ahora</button></a>
+        <a href="#licencias"><button>Solicitar Licencia</button></a>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios">
+        <h2>Servicios</h2>
+        <div class="services">
+            <div class="service">
+                <h3>Copias de documentos</h3>
+                <p>Blanco y negro o color, tamaños A4 y A3, entrega rápida o recogida en tienda.</p>
+            </div>
+            <div class="service">
+                <h3>Activación de licencias</h3>
+                <p>Windows 10/11 y Office 365. Instalación remota o presencial.</p>
+            </div>
+            <div class="service">
+                <h3>Limpieza y optimización</h3>
+                <p>Eliminación de virus y archivos temporales, aceleración del sistema.</p>
+            </div>
+            <div class="service">
+                <h3>Soporte técnico</h3>
+                <p>Asesoría e instalación de software, solución de problemas de Windows.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pedir Copias -->
+    <section id="copias">
+        <h2>Pedir Copias</h2>
+        <form onsubmit="alert('Pedido enviado. Nos contactaremos pronto!'); return false;">
+            <input type="text" placeholder="Nombre completo" required>
+            <input type="email" placeholder="Correo electrónico" required>
+            <input type="tel" placeholder="Teléfono" required>
+            <input type="file" required>
+            <input type="number" placeholder="Cantidad de copias" required>
+            <select required>
+                <option value="">Color / Blanco y Negro</option>
+                <option value="B/N">Blanco y Negro</option>
+                <option value="Color">Color</option>
+            </select>
+            <select required>
+                <option value="">Doble cara</option>
+                <option value="Si">Sí</option>
+                <option value="No">No</option>
+            </select>
+            <textarea placeholder="Comentarios adicionales"></textarea>
+            <button type="submit">Enviar Pedido</button>
+        </form>
+    </section>
+
+    <!-- Licencias -->
+    <section id="licencias">
+        <h2>Solicitar Licencias Windows/Office 365</h2>
+        <form onsubmit="alert('Solicitud enviada. Te contactaremos para la activación.'); return false;">
+            <input type="text" placeholder="Nombre completo" required>
+            <input type="email" placeholder="Correo electrónico" required>
+            <input type="tel" placeholder="Teléfono" required>
+            <select required>
+                <option value="">Selecciona Producto</option>
+                <option value="Win10">Windows 10</option>
+                <option value="Win11">Windows 11</option>
+                <option value="Office365">Office 365</option>
+            </select>
+            <select required>
+                <option value="">Modalidad</option>
+                <option value="Remota">Instalación remota</option>
+                <option value="Presencial">Instalación presencial</option>
+            </select>
+            <textarea placeholder="Comentarios adicionales"></textarea>
+            <button type="submit">Solicitar Licencia</button>
+        </form>
+    </section>
+
+    <!-- Precios -->
+    <section id="precios">
+        <h2>Precios</h2>
+        <div class="prices">
+            <div class="price-item"><h3>Copias B/N</h3><p>$0.10 por hoja</p></div>
+            <div class="price-item"><h3>Copias Color</h3><p>$0.25 por hoja</p></div>
+            <div class="price-item"><h3>Activación Windows</h3><p>$20</p></div>
+            <div class="price-item"><h3>Activación Office 365</h3><p>$25</p></div>
+            <div class="price-item"><h3>Limpieza PC</h3><p>$15</p></div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>WhatsApp: <a href="https://wa.me/50712345678" target="_blank">+507 1234 5678</a></p>
+        <p>Correo: contacto@tusitio.com</p>
+        <p>Dirección: Calle Falsa 123, Ciudad</p>
+        <p>Horario: Lunes a Viernes 9:00 a.m. – 6:00 p.m.</p>
+        <form onsubmit="alert('Mensaje enviado. Gracias por contactarnos!'); return false;">
+            <input type="text" placeholder="Nombre" required>
+            <input type="email" placeholder="Correo" required>
+            <textarea placeholder="Mensaje" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 TuPC en Orden – Todos los derechos reservados | Política de privacidad | Términos y condiciones
+    </footer>
+
+    <!-- Botón WhatsApp -->
+    <a href="https://wa.me/50712345678" target="_blank" class="btn-whatsapp">💬</a>
+
+</body>
+</html>
